@@ -1,0 +1,13 @@
+{
+  "item.spellsandspirits.spellbook.named": "Spellbook: %s",
+  "item.spellsandspirits.thunderbird_feather": "Thunderbird Feather",
+  "item.spellsandspirits.grimoire": "Grimoire",
+  "spell.book.name": "Spellbook: %s",
+  "spell.core.fireball": "Fireball",
+  "spell.effect.explosion": "Explosion",
+  "spell.effect.knockback": "Knockback",
+  "spell.modifier.quick_cast": "Quick Cast",
+  "spell.name.with_effects": "%s with %s",
+  "spell.name.with_modifiers": "%s (%s)",
+  "spell.name.full": "%s with %s (%s)"
+}
